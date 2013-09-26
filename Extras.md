@@ -42,7 +42,7 @@ Show / Hide Desktop Icons ~ *by [Edwin Allan](http://www.alfredforum.com/topic/1
 ## Messaging
 
 ### [GIF+Dropbox+Alfred+Cloudapp Workflow](https://github.com/themanro/gif-dropbox-cloudapp-alfred) (1.0) ~ [Download](https://github.com/themanro/gif-dropbox-cloudapp-alfred)
-Quickly share locally saved gif via short url. ~ *by [Jonnie Hallman](http://destroytoday.com) & [Roman Rusinov(http://themanro.com).*
+Quickly share locally saved gif via short url. ~ *by [Jonnie Hallman](http://destroytoday.com)* ~ *[Roman Rusinov(http://themanro.com).*
 
 > Keywords: `gif`
 
