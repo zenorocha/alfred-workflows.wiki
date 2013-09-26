@@ -8,6 +8,10 @@ So do you want more?
 
 * TODO: [DevDoctor](http://wemakeawesomesh.it/alfred-dev-doctor/)
 
+## Continuous Integration
+
+* TODO: [Jenkins ](https://github.com/jeroenseegers/alfred-jenkins-workflow)
+
 ## FTP
 
 * TODO: Filezilla
@@ -29,3 +33,8 @@ Show / Hide Desktop Icons ~ *by [Edwin Allan](http://www.alfredforum.com/topic/1
 > Keywords: `toggleicons`
 
 ![Toggle Icons Workflow](http://d.pr/i/JPyh+)
+
+## Virtual Machines
+
+* TODO: [VirtualBox](https://github.com/willfarrell/alfred-workflows)
+* TODO: [VMWare](https://github.com/ctwise/alfred-workflows)
