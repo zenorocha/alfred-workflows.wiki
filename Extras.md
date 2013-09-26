@@ -1,5 +1,13 @@
 So do you want more?
 
+### [IPinfo](http://www.alfredforum.com/topic/3157-ipinfo-workflow-ip-address-geolocation-hostname-network-provider/) (1.0) ~ [Download](https://www.dropbox.com/s/eozqq3vqi2akpyg/ipinfo.alfredworkflow)
+
+Get information about your own IP address, or look up details for another IP. Information includes the IP itself, network owner, hostname, and geolocation.
+
+![screenshot](https://f.cloud.github.com/assets/26079/1206912/5e7d318c-25a2-11e3-8feb-2b5d09d88728.png)
+
+> Keywords: `ip`.
+
 ## Code Editors
 
 * TODO: Textmate
