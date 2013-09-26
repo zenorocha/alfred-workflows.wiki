@@ -38,3 +38,12 @@ Show / Hide Desktop Icons ~ *by [Edwin Allan](http://www.alfredforum.com/topic/1
 
 * TODO: [VirtualBox](https://github.com/willfarrell/alfred-workflows)
 * TODO: [VMWare](https://github.com/ctwise/alfred-workflows)
+
+## Messaging
+
+### [GIF+Dropbox+Alfred+Cloudapp Workflow](https://github.com/themanro/gif-dropbox-cloudapp-alfred) (1.0) ~ [Download](https://github.com/themanro/gif-dropbox-cloudapp-alfred)
+Quickly share locally saved gif via short url. ~ *by [Jonnie Hallman](http://destroytoday.com) & [Roman Rusinov(http://themanro.com).*
+
+> Keywords: `gif`
+
+![screenshot](https://f.cloud.github.com/assets/2836170/1213776/41e0a66a-2630-11e3-920b-b2ccf64a16d7.png)
