@@ -14,7 +14,7 @@ Get an instant list of your Transmit favorites ~ *by [Jefferson](http://www.alfr
 
 ## Operation System
 
-### [Toggle Desktop Icons](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/) (1.0) ~ [Download](https://github.com/zenorocha/alfred-workflows/raw/master/toggle-icons/toggle-icons.alfredworkflow)
+### [Toggle Desktop Icons](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/) (1.0) ~ [Download](http://cl.ly/OEG8/download/Show%3AHide%20Desktop%20Icons.alfredworkflow)
 
 Show / Hide Desktop Icons ~ *by [Edwin Allan](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/).*
 
