@@ -2,7 +2,11 @@ So do you want more?
 
 ## Code Editors
 
+* TODO: Textmate
+
 ## FTP
+
+* TODO: Filezilla
 
 ### [Transmit](http://www.alfredforum.com/topic/2185-transmit-favorites-workflow-works-with-mas-version/) (1.0) ~ [Download](http://db.tt/fxQguT0X)
 
