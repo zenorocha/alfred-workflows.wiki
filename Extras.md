@@ -58,7 +58,7 @@ Quickly share locally saved gif via short url. ~ *by [Jonnie Hallman](http://des
 
 ## Issue Management Systems
 
-### [Liferay Jira](https://github.com/zenorocha/alfred-workflows/tree/master/liferay-jira) (1.0) ~ [Download](http://zno.io/RcDS)
+### [Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira) (1.0) ~ [Download](https://github.com/zenorocha/alfred-liferay-jira/blob/master/liferay-jira.alfredworkflow?raw=true)
 
 Open [Liferay's Jira](https://issues.liferay.com/) tickets in the browser ~ *by [@zenorocha](https://github.com/zenorocha/).*
 
