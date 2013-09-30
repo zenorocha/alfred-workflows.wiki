@@ -55,3 +55,15 @@ Quickly share locally saved gif via short url. ~ *by [Jonnie Hallman](http://des
 > Keywords: `gif`
 
 ![screenshot](https://f.cloud.github.com/assets/2836170/1213776/41e0a66a-2630-11e3-920b-b2ccf64a16d7.png)
+
+## Issue Management Systems
+
+### [Liferay Jira](https://github.com/zenorocha/alfred-workflows/tree/master/liferay-jira) (1.0) ~ [Download](http://zno.io/RcDS)
+
+Open [Liferay's Jira](https://issues.liferay.com/) tickets in the browser ~ *by [@zenorocha](https://github.com/zenorocha/).*
+
+> Keywords: `aui`, `lps`, `mob`.
+
+![LPS Workflow](http://f.cl.ly/items/1j3z3o1R3z282k2u1Q37/alfred-lps.png)
+![AUI Workflow](http://f.cl.ly/items/0C3i0q033M300n0p1o3Z/alfred-aui.png)
+![Mobile Workflow](http://f.cl.ly/items/2E411H401A2q0N2S0E26/alfred-mob.png)
