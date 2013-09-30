@@ -67,3 +67,7 @@ Open [Liferay's Jira](https://issues.liferay.com/) tickets in the browser ~ *by 
 ![LPS Workflow](http://f.cl.ly/items/1j3z3o1R3z282k2u1Q37/alfred-lps.png)
 ![AUI Workflow](http://f.cl.ly/items/0C3i0q033M300n0p1o3Z/alfred-aui.png)
 ![Mobile Workflow](http://f.cl.ly/items/2E411H401A2q0N2S0E26/alfred-mob.png)
+
+## Do you want even more?
+
+Plenty more workflows at the actual site: http://www.alfredforum.com/forum/3-share-your-workflows/
