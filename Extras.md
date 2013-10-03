@@ -56,6 +56,11 @@ Quickly share locally saved gif via short url. ~ *by [Jonnie Hallman](http://des
 
 ![screenshot](https://f.cloud.github.com/assets/2836170/1213776/41e0a66a-2630-11e3-920b-b2ccf64a16d7.png)
 
+## Git Client 
+
+* TODO: [SourceTree](https://github.com/zhaocai/alfred2-sourcetree-workflow)
+* TODO: [Tower](https://github.com/cjlucas/tower-alfred-workflow)
+
 ## Issue Management Systems
 
 ### [Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira) (1.0) ~ [Download](https://github.com/zenorocha/alfred-liferay-jira/blob/master/liferay-jira.alfredworkflow?raw=true)
