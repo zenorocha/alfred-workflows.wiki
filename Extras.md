@@ -42,6 +42,8 @@ Show / Hide Desktop Icons ~ *by [Edwin Allan](http://www.alfredforum.com/topic/1
 
 ![Toggle Icons Workflow](http://d.pr/i/JPyh+)
 
+* TODO: [Folder](http://www.alfredforum.com/topic/995-find-folder-%E2%80%94%C2%A0search-by-folder-name-workflow/)
+
 ## Virtual Machines
 
 * TODO: [VirtualBox](https://github.com/willfarrell/alfred-workflows)
