@@ -42,6 +42,9 @@ Get an instant list of your Transmit favorites ~ *by [Jefferson](http://www.alfr
 
 ## Operation System
 
+* TODO: [Folder](http://www.alfredforum.com/topic/995-find-folder-%E2%80%94%C2%A0search-by-folder-name-workflow/)
+* TODO: [Clear DNS](http://randomerrata.com/post/49934511898/clear-dns-cache)
+
 ### [Toggle Desktop Icons](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/) (1.0) ~ [Download](http://cl.ly/OEG8/download/Show%3AHide%20Desktop%20Icons.alfredworkflow)
 
 Show / Hide Desktop Icons ~ *by [Edwin Allan](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/).*
@@ -57,8 +60,6 @@ Get information about your own IP address, or look up details for another IP. In
 ![screenshot](https://f.cloud.github.com/assets/26079/1206912/5e7d318c-25a2-11e3-8feb-2b5d09d88728.png)
 
 > Keywords: `ip`.
-
-* TODO: [Folder](http://www.alfredforum.com/topic/995-find-folder-%E2%80%94%C2%A0search-by-folder-name-workflow/)
 
 ## Virtual Machines
 
