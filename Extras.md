@@ -20,7 +20,7 @@ Get information about your own IP address, or look up details for another IP. In
 
 ### [Jenkins](https://github.com/jeroenseegers/alfred-jenkins-workflow) (2.0) ~ [Download](https://github.com/jeroenseegers/alfred-jenkins-workflow/raw/master/Jenkins.alfredworkflow)
 
-Show you Jenkins builds and their status ~ *by [jeroenseegers](https://github.com/jeroenseegers).*
+Show you Jenkins builds and their status ~ *by [@jeroenseegers](https://github.com/jeroenseegers).*
 
 > Keywords: `jenkins status`.
 
@@ -30,7 +30,7 @@ Show you Jenkins builds and their status ~ *by [jeroenseegers](https://github.co
 
 ### [Filezilla](https://github.com/jeffmagill/alfred-open-in-filezilla) (1.0) ~ [Download](https://github.com/jeffmagill/alfred-open-in-filezilla/raw/master/Open-in-Filezilla.alfredworkflow)
 
-Get an instant list of your Filezilla favorites and connect to them ~ *by [jeffmagill](https://github.com/jeffmagill).*
+Get an instant list of your Filezilla favorites and connect to them ~ *by [@jeffmagill](https://github.com/jeffmagill).*
 
 > Keywords: `fz`.
 
