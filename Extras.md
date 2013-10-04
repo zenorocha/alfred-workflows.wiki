@@ -18,7 +18,13 @@ Get information about your own IP address, or look up details for another IP. In
 
 ## Continuous Integration
 
-* TODO: [Jenkins ](https://github.com/jeroenseegers/alfred-jenkins-workflow)
+### [Jenkins](https://github.com/jeroenseegers/alfred-jenkins-workflow) (2.0) ~ [Download](https://github.com/jeroenseegers/alfred-jenkins-workflow/raw/master/Jenkins.alfredworkflow)
+
+Show you Jenkins builds and their status ~ *by [jeroenseegers](https://github.com/jeroenseegers).*
+
+> Keywords: `jenkins status`.
+
+![Jenkins Workflow](http://f.cl.ly/items/18320B1U3x0K0Y3G1U2w/alfred-jenkins.png)
 
 ## FTP
 
