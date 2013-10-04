@@ -24,7 +24,7 @@ So do you want more?
 * [SourceTree](https://github.com/zhaocai/alfred2-sourcetree-workflow)
 * [Tower](https://github.com/cjlucas/tower-alfred-workflow)
 
-## Issue Management Systems
+## Issue Management
 
 * [Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira)
 * [Sprintly](https://github.com/samrayner/Sprintly-for-Alfred)
