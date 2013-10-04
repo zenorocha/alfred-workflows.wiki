@@ -22,7 +22,13 @@ Get information about your own IP address, or look up details for another IP. In
 
 ## FTP
 
-* TODO: Filezilla
+### [Filezilla](https://github.com/jeffmagill/alfred-open-in-filezilla) (1.0) ~ [Download](https://github.com/jeffmagill/alfred-open-in-filezilla/raw/master/Open-in-Filezilla.alfredworkflow)
+
+Get an instant list of your Filezilla favorites and connect to them ~ *by [jeffmagill](https://github.com/jeffmagill).*
+
+> Keywords: `fz`.
+
+![Filezilla Workflow](http://f.cl.ly/items/0F2c3d1a1j1d3T2l1E3f/alfred-fz.png)
 
 ### [Transmit](http://www.alfredforum.com/topic/2185-transmit-favorites-workflow-works-with-mas-version/) (1.0) ~ [Download](http://db.tt/fxQguT0X)
 
