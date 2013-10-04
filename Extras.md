@@ -92,6 +92,28 @@ Open [Liferay's Jira](https://issues.liferay.com/) tickets in the browser ~ *by 
 ![AUI Workflow](http://f.cl.ly/items/0C3i0q033M300n0p1o3Z/alfred-aui.png)
 ![Mobile Workflow](http://f.cl.ly/items/2E411H401A2q0N2S0E26/alfred-mob.png)
 
+### [Sprintly](https://github.com/samrayner/Sprintly-for-Alfred) (1.0.1) ~ [Download](https://github.com/samrayner/Sprintly-for-Alfred/releases)
+
+An Alfred 2 Workflow for managing Sprint.ly products.
+
+{foo} = required argument   
+_{bar}_ = optional argument
+
+**sly product _{filter}_** - List products, `return` to switch active product, `alt+return` to view in browser
+
+**sly list {status} _{@name}_ _{filter}_** - List items (optionally filtered by person), `return` to view in browser
+
+**sly start _{filter}_** - List Backlog items, `return` to move item to Current, `alt+return` to view in browser. Also copies a `git branch` command for the item to the clipboard and starts a [TicToc][] task if TicToc is running.
+
+**sly finish _{filter}_** - List Current items, `return` to move item to Completed, `alt+return` to view in browser. Also stops the TicToc task for the item if one was started.
+
+**sly new {type} _{size}_ {title} _{#tag}_ _{@name}_** - Add a new item to Backlog (hit `return` when done)
+
+**sly item #{id}** - Preview an item by ID, `return` to view in browser
+
+![List Items](http://i.imgur.com/cYCxHnH.jpg)
+![Create Stories](http://i.imgur.com/fJjuJxS.jpg)
+
 ## Do you want even more?
 
 Plenty more workflows at the actual site: http://www.alfredforum.com/forum/3-share-your-workflows/
