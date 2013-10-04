@@ -2,7 +2,9 @@ So do you want more?
 
 ## Code Editors
 
-* TODO: Textmate
+* TODO: [Textmate 2](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-textmate-2)
+* TODO: [Sublime Text 2](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-sublime-text-2)
+* TODO: [Chocolat](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-chocolat)
 
 ## Code Documentation
 
@@ -13,6 +15,8 @@ So do you want more?
 ### [Jenkins](https://github.com/jeroenseegers/alfred-jenkins-workflow) (2.0) ~ [Download](https://github.com/jeroenseegers/alfred-jenkins-workflow/raw/master/Jenkins.alfredworkflow)
 
 Show you Jenkins builds and their status ~ *by [@jeroenseegers](https://github.com/jeroenseegers).*
+
+P.S.: After adding it to your workflow collection, be sure to set the correct URL to your Jenkins CI instance by double-clicking the `Script Filter` and replacing `URL_TO_YOUR_JENKINS_INSTANCE` with the actual URL of your Jenkins CI instance. If your Jenkins instance requires authentication, just set the url to `http://USERNAME:PASSWORD@url_to_your_instance.com/`.
 
 > Keywords: `jenkins status`.
 
