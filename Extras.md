@@ -19,6 +19,16 @@ So do you want more?
 * [Filezilla](https://github.com/jeffmagill/alfred-open-in-filezilla)
 * [Transmit](http://www.alfredforum.com/topic/2185-transmit-favorites-workflow-works-with-mas-version/)
 
+## Git Client 
+
+* [SourceTree](https://github.com/zhaocai/alfred2-sourcetree-workflow)
+* [Tower](https://github.com/cjlucas/tower-alfred-workflow)
+
+## Issue Management Systems
+
+* [Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira)
+* [Sprintly](https://github.com/samrayner/Sprintly-for-Alfred)
+
 ## Operation System
 
 * [Clear DNS](http://randomerrata.com/post/49934511898/clear-dns-cache)
@@ -31,19 +41,9 @@ So do you want more?
 * [VirtualBox](https://github.com/willfarrell/alfred-workflows)
 * [VMWare](https://github.com/ctwise/alfred-workflows)
 
-## Git Client 
+## Miscellaneous
 
-* [SourceTree](https://github.com/zhaocai/alfred2-sourcetree-workflow)
-* [Tower](https://github.com/cjlucas/tower-alfred-workflow)
-
-## Issue Management Systems
-
-* [Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira)
-* [Sprintly](https://github.com/samrayner/Sprintly-for-Alfred)
-
-## Others
-
-* [GIF+Dropbox+Alfred+Cloudapp Workflow](https://github.com/themanro/gif-dropbox-cloudapp-alfred)
+* [GIF + Dropbox + Cloudapp](https://github.com/themanro/gif-dropbox-cloudapp-alfred)
 
 ## Do you want even more?
 
