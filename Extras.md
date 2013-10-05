@@ -35,6 +35,7 @@ So do you want more?
 * [Folder](http://www.alfredforum.com/topic/995-find-folder-%E2%80%94%C2%A0search-by-folder-name-workflow/)
 * [Toggle Desktop Icons](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/)
 * [IPinfo](http://www.alfredforum.com/topic/3157-ipinfo-workflow-ip-address-geolocation-hostname-network-provider/)
+* [WindowResizer](https://github.com/GarthDB/WindowResizer/releases)
 
 ## Virtual Machines
 
