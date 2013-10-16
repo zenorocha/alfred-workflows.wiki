@@ -39,8 +39,8 @@ So do you want more?
 
 ## Virtual Machines
 
-* [VirtualBox](https://github.com/willfarrell/alfred-workflows)
-* [VMWare](https://github.com/ctwise/alfred-workflows)
+* [Parallels](http://www.alfredforum.com/topic/202-parallels-desktop-workflow/)
+* [VMWare](http://www.alfredforum.com/topic/457-vmware-fusion-controller/)
 
 ## Miscellaneous
 
