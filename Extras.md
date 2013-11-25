@@ -42,6 +42,10 @@ So do you want more?
 * [Parallels](http://www.alfredforum.com/topic/202-parallels-desktop-workflow/)
 * [VMWare](http://www.alfredforum.com/topic/457-vmware-fusion-controller/)
 
+## Translator
+
+* [Youdao Translate](https://github.com/samqiu/Youdao.alfredworkflow)
+
 ## Miscellaneous
 
 * [GIF + Dropbox + Cloudapp](https://github.com/themanro/gif-dropbox-cloudapp-alfred)
