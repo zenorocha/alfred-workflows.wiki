@@ -44,6 +44,7 @@ So do you want more?
 
 ## Translator
 
+* [Google Translate](http://www.alfredforum.com/topic/1851-yet-another-google-translate-workflow-with-inline-results/)
 * [Youdao Translate](https://github.com/samqiu/Youdao.alfredworkflow)
 
 ## Miscellaneous
