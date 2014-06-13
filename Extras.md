@@ -31,6 +31,7 @@ So do you want more?
 
 ## Operation System
 
+* [DNS Lookups with dig](https://github.com/phallstrom/AlfredDig)
 * [Clear DNS](http://randomerrata.com/post/49934511898/clear-dns-cache)
 * [Folder](http://www.alfredforum.com/topic/995-find-folder-%E2%80%94%C2%A0search-by-folder-name-workflow/)
 * [Toggle Desktop Icons](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/)
