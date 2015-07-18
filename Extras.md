@@ -29,15 +29,18 @@ So do you want more?
 * [Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira)
 * [Sprintly](https://github.com/samrayner/Sprintly-for-Alfred)
 
-## Operation System
+## Mac OS X
+
+* [Folder](http://www.alfredforum.com/topic/995-find-folder-%E2%80%94%C2%A0search-by-folder-name-workflow/)
+* [Toggle Desktop Icons](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/)
+* [WindowResizer](https://github.com/GarthDB/WindowResizer/releases)
+* [Show or Hide "Hidden Files" on Finder](https://github.com/augenauf/alfred-workflows/raw/master/show-hide-files/Show%20%7C%20Hide%20Files%201.0.alfredworkflow)
+
+## Network
 
 * [DNS Lookups with dig](https://github.com/phallstrom/AlfredDig)
 * [Clear DNS](http://randomerrata.com/post/49934511898/clear-dns-cache)
-* [Folder](http://www.alfredforum.com/topic/995-find-folder-%E2%80%94%C2%A0search-by-folder-name-workflow/)
-* [Toggle Desktop Icons](http://www.alfredforum.com/topic/1923-toggle-desktop-icons-visibility/)
 * [IPinfo](http://www.alfredforum.com/topic/3157-ipinfo-workflow-ip-address-geolocation-hostname-network-provider/)
-* [WindowResizer](https://github.com/GarthDB/WindowResizer/releases)
-* [Show or Hide "Hidden Files" on Finder](https://github.com/augenauf/alfred-workflows/raw/master/show-hide-files/Show%20%7C%20Hide%20Files%201.0.alfredworkflow)
 
 ## Virtual Machines
 
