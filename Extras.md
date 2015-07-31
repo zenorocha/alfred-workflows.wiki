@@ -5,6 +5,7 @@ So do you want more?
 * [Textmate 2](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-textmate-2)
 * [Sublime Text 2](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-sublime-text-2)
 * [Chocolat](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-chocolat)
+* [MacVim](https://github.com/chusiang/alfred-workflows/tree/master/macvim)
 
 ## Code Documentation
 
