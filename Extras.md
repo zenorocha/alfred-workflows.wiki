@@ -57,6 +57,7 @@ So do you want more?
 ## Miscellaneous
 
 * [CDN](https://github.com/willfarrell/alfred-cdn-workflow)
+* [Code Case](https://github.com/Boulangerie/alfred-the-baker/tree/master/code-case)
 * [GIF + Dropbox + Cloudapp](https://github.com/themanro/gif-dropbox-cloudapp-alfred)
 * [Add event in Calendar](https://github.com/rtoshiro/alfred-workflows-addcalendarevent)
 * [Text snippets without third-party applications](https://github.com/rtoshiro/alfred-workflows-textshortcut)
