@@ -37,17 +37,23 @@ So do you want more?
 * [WindowResizer](https://github.com/GarthDB/WindowResizer/releases)
 * [Show or Hide "Hidden Files" on Finder](https://github.com/augenauf/alfred-workflows/raw/master/show-hide-files/Show%20%7C%20Hide%20Files%201.0.alfredworkflow)
 * [Contrl Sytem Volume](https://github.com/autosquid/keyboardvolume/tree/master/keyboardvolume)
+* [Restart App](http://www.packal.org/workflow/restart-app)
 
 ## Network
 
 * [DNS Lookups with dig](https://github.com/phallstrom/AlfredDig)
 * [Clear DNS](http://randomerrata.com/post/49934511898/clear-dns-cache)
 * [IPinfo](http://www.alfredforum.com/topic/3157-ipinfo-workflow-ip-address-geolocation-hostname-network-provider/)
+* [Wifi, VPN, DNS](https://github.com/mrodalgaard/alfred-network-workflow)
 
 ## Virtual Machines
 
 * [Parallels](http://www.alfredforum.com/topic/202-parallels-desktop-workflow/)
 * [VMWare](http://www.alfredforum.com/topic/457-vmware-fusion-controller/)
+
+## Tasks
+
+* [Wunderlist](http://www.packal.org/workflow/wunderlist-workflow-alfred)
 
 ## Translator
 
@@ -62,6 +68,7 @@ So do you want more?
 * [Add event in Calendar](https://github.com/rtoshiro/alfred-workflows-addcalendarevent)
 * [Text snippets without third-party applications](https://github.com/rtoshiro/alfred-workflows-textshortcut)
 * [ImageOptim](https://github.com/ramiroaraujo/alfred-image-optim-workflow)
+* [Caffeinate](http://www.packal.org/workflow/caffeinate-control)
 
 ## Do you want even more?
 
