@@ -69,6 +69,7 @@ So do you want more?
 * [Text snippets without third-party applications](https://github.com/rtoshiro/alfred-workflows-textshortcut)
 * [ImageOptim](https://github.com/ramiroaraujo/alfred-image-optim-workflow)
 * [Caffeinate](http://www.packal.org/workflow/caffeinate-control)
+* [QR Code](https://github.com/fate-lovely/alfred-qrcode-workflow)
 
 ## Do you want even more?
 
