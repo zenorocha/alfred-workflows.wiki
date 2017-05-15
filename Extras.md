@@ -67,6 +67,7 @@ So do you want more?
 * [GIF + Dropbox + Cloudapp](https://github.com/themanro/gif-dropbox-cloudapp-alfred)
 * [Add event in Calendar](https://github.com/rtoshiro/alfred-workflows-addcalendarevent)
 * [Text snippets without third-party applications](https://github.com/rtoshiro/alfred-workflows-textshortcut)
+* [Homebrew](https://github.com/fniephaus/alfred-homebrew)
 * [ImageOptim](https://github.com/ramiroaraujo/alfred-image-optim-workflow)
 * [Caffeinate](http://www.packal.org/workflow/caffeinate-control)
 * [QR Code](https://github.com/fate-lovely/alfred-qrcode-workflow)
