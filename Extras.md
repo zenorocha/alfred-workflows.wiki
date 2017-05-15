@@ -71,6 +71,7 @@ So do you want more?
 * [ImageOptim](https://github.com/ramiroaraujo/alfred-image-optim-workflow)
 * [Caffeinate](http://www.packal.org/workflow/caffeinate-control)
 * [QR Code](https://github.com/fate-lovely/alfred-qrcode-workflow)
+* [WikiLater](https://github.com/EricWen229/AlfredWorkflows/blob/master/WikiLater.alfredworkflow)
 
 ## Do you want even more?
 
