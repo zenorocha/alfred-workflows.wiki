@@ -73,6 +73,7 @@ So do you want more?
 * [Caffeinate](http://www.packal.org/workflow/caffeinate-control)
 * [QR Code](https://github.com/fate-lovely/alfred-qrcode-workflow)
 * [WikiLater](https://github.com/EricWen229/AlfredWorkflows/blob/master/WikiLater.alfredworkflow)
+* [Alfred PDF Tools](https://github.com/xilopaint/alfred-pdf-tools)
 
 ## Do you want even more?
 
