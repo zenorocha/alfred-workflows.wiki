@@ -55,6 +55,7 @@ So do you want more?
 ## Tasks
 
 * [Wunderlist](http://www.packal.org/workflow/wunderlist-workflow-alfred)
+* [Things](https://github.com/xilopaint/alfred-things)
 
 ## Translator
 
