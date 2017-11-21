@@ -6,6 +6,7 @@ So do you want more?
 * [Sublime Text 2](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-sublime-text-2)
 * [Chocolat](https://github.com/franzheidl/alfred-workflows/tree/master/open-with-chocolat)
 * [MacVim](https://github.com/chusiang/alfred-workflows/tree/master/macvim)
+* [Visual Studio Code](https://github.com/iamstevendao/alfred-open-with-vscode)
 
 ## Code Documentation
 
