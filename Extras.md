@@ -28,7 +28,7 @@ So do you want more?
 
 ## Issue Management
 
-* [Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira)
+* ~~[Liferay Jira](https://github.com/zenorocha/alfred-liferay-jira)~~ Moved/Deleted
 * [Sprintly](https://github.com/samrayner/Sprintly-for-Alfred)
 
 ## Mac OS X
