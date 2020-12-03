@@ -77,6 +77,7 @@ So do you want more?
 * [WikiLater](https://github.com/EricWen229/AlfredWorkflows/blob/master/WikiLater.alfredworkflow)
 * [Alfred PDF Tools](https://github.com/xilopaint/alfred-pdf-tools)
 * [Alfred String Operations](https://github.com/fatih-yavuz/alfred-string-operations)
+* [Hue Timer](https://github.com/fatih-yavuz/alfred-timer-workflow)
 
 ## Do you want even more?
 
