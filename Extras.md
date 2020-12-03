@@ -76,6 +76,7 @@ So do you want more?
 * [QR Code](https://github.com/fate-lovely/alfred-qrcode-workflow)
 * [WikiLater](https://github.com/EricWen229/AlfredWorkflows/blob/master/WikiLater.alfredworkflow)
 * [Alfred PDF Tools](https://github.com/xilopaint/alfred-pdf-tools)
+* [Alfred String Operations](https://github.com/fatih-yavuz/alfred-string-operations)
 
 ## Do you want even more?
 
